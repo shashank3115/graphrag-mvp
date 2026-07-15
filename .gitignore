@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Project outputs
+artifacts/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
